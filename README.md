@@ -26,6 +26,8 @@ Xbox 360 version:
 3. Open the extracted folder and copy the Default.xex file from the version you choose and move it to the root folder of your game, confirming the replacement.
 4. Done
 
+Note: In the Xbox 360 version of RE4, it is more reliable to press the A button repeatedly after being grabbed, but you don’t need to press it quickly, doing slowly is sufficient.
+
 **RE5**: 
 
 1. Install the Ultimate Asi Loader in in the game's root folder
